@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Инна Бородкина | Энергетический Алхимик</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        /* Basic Setup */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FEFBFD; /* A slightly warmer pinkish white */
+            color: #4A3F6B; /* Deep purple for text */
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        /* Typography */
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        /* Custom Colors & Elements */
+        .bg-vibrant-purple {
+            background-color: #E1D4F4; /* A more vibrant, warmer purple */
+        }
+        .text-main-purple {
+            color: #4A3F6B;
+        }
+        /* Buttons */
+        .btn-primary {
+            background-color: #4A3F6B;
+            color: #FFFFFF;
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            background-color: #3A3055;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .btn-secondary {
+            background-color: transparent;
+            color: #4A3F6B;
+            border: 1px solid #4A3F6B;
+            transition: all 0.3s ease;
+        }
+        .btn-secondary:hover {
+            background-color: #4A3F6B;
+            color: #FFFFFF;
+        }
+        /* Language Switcher Styling */
+        .lang-switch button.active {
+            font-weight: 700;
+            color: #4A3F6B;
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+        .lang-switch button {
+            color: #938BAF;
+        }
+        /* Image Styling */
+        .photo-bw {
+            filter: grayscale(100%);
+            opacity: 0.95;
+        }
+        /* Review Card Styling */
+        .review-card {
+            background: #FFFFFF;
+            border: 1px solid #EAE6F3;
+        }
+        /* Premium Card Styling */
+        .premium-card {
+            background: linear-gradient(135deg, #4A3F6B 0%, #6A5A90 100%);
+            color: #FFFFFF;
+        }
+        .premium-card .btn-premium {
+            background-color: #FFFFFF;
+            color: #4A3F6B;
+            transition: all 0.3s ease;
+        }
+        .premium-card .btn-premium:hover {
+            background-color: #F0EBF8;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header & Language Switch -->
+    <header class="p-4 sm:p-6 fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-sm shadow-sm">
+        <div class="container mx-auto flex justify-between items-center">
+            <h3 class="text-xl font-bold text-main-purple" data-lang-en="Inna Borodkina" data-lang-ru="Инна Бородкина">Инна Бородкина</h3>
+            <div class="lang-switch flex items-center space-x-3 text-sm">
+                <button id="lang-en-btn" onclick="switchLang('en')">EN</button>
+                <span class="text-gray-300">|</span>
+                <button id="lang-ru-btn" class="active" onclick="switchLang('ru')">RU</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="pt-24">
+        <!-- Hero Section -->
+        <section id="hero" class="py-16 sm:py-24">
+            <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-center md:text-left">
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight text-main-purple" data-lang-en="The Chemistry of the Soul" data-lang-ru="Химия Души">Химия Души</h1>
+                    <p class="mt-4 text-lg sm:text-xl text-gray-600" data-lang-en="My name is Inna Borodkina. With a Ph.D. in Chemistry, I spent 20 years studying the world's physical matter. Now, I work with the matter that truly matters: your energy." data-lang-ru="Меня зовут Инна Бородкина. Как доктор химических наук, я 20 лет изучала физическую материю мира. Теперь я работаю с тем, что действительно имеет значение: с вашей энергией.">Меня зовут Инна Бородкина. Как доктор химических наук, я 20 лет изучала физическую материю мира. Теперь я работаю с тем, что действительно имеет значение: с вашей энергией.</p>
+                    <div class="mt-8 flex justify-center md:justify-start space-x-4">
+                        <a href="#services" class="btn-primary px-8 py-3 rounded-full font-bold text-lg" data-lang-en="Book a Session" data-lang-ru="Записаться на сессию">Записаться на сессию</a>
+                    </div>
+                </div>
+                <div class="flex justify-center mt-8 md:mt-0">
+                    <div class="w-80 h-96 sm:w-96 sm:h-[480px] rounded-2xl overflow-hidden shadow-2xl transform md:rotate-3">
+                        <img src="https://images.unsplash.com/photo-1584488943324-53102ddd3433?q=80&w=1887&auto=format&fit=crop" 
+                             alt="Inna Borodkina" 
+                             class="w-full h-full object-cover photo-bw"
+                             onerror="this.onerror=null;this.src='https://placehold.co/400x500/EAE6F3/4A3F6B?text=Inna';">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Methodology Section -->
+        <section id="method" class="bg-vibrant-purple py-16 sm:py-20">
+            <div class="container mx-auto px-6 text-center max-w-3xl">
+                <h2 class="text-3xl sm:text-4xl font-bold text-main-purple" data-lang-en="My Approach: Science Meets Energy" data-lang-ru="Мой подход: Наука встречается с Энергией">Мой подход: Наука встречается с Энергией</h2>
+                <p class="mt-4 text-lg text-gray-700" data-lang-en="Burnout, anxiety, and feeling 'stuck' are not character flaws—they are symptoms of an energetic imbalance. My work is not about abstract concepts; it's a precise, diagnostic process. We identify the root cause of your energy leaks, clear the blockages, and recalibrate your system for clarity, resilience, and flow." data-lang-ru="Выгорание, тревога и ощущение «тупика» — это не недостатки характера, а симптомы энергетического дисбаланса. Моя работа — это не абстрактные концепции; это точный, диагностический процесс. Мы находим первопричину ваших утечек энергии, убираем блоки и перенастраиваем вашу систему на ясность, стойкость и поток.">Выгорание, тревога и ощущение «тупика» — это не недостатки характера, а симптомы энергетического дисбаланса. Моя работа — это не абстрактные концепции; это точный, диагностический процесс. Мы находим первопричину ваших утечек энергии, убираем блоки и перенастраиваем вашу систему на ясность, стойкость и поток.</p>
+            </div>
+        </section>
+
+        <!-- Reviews Section -->
+        <section id="reviews" class="py-16 sm:py-24">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl sm:text-4xl font-bold text-center mb-12 text-main-purple" data-lang-en="What My Clients Say" data-lang-ru="Что говорят мои клиенты">Что говорят мои клиенты</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Review 1 -->
+                    <div class="review-card p-6 rounded-2xl shadow-lg">
+                        <p class="text-gray-700 italic" data-lang-en="&quot;After two sessions, the constant background noise in my head just... stopped. I don't know how she does it, but it's like she found the mute button for my anxiety. It's damn near magic.&quot;" data-lang-ru="«После двух сессий фоновый шум в моей голове просто... прекратился. Я не знаю, как она это делает, но она будто нашла кнопку выключения звука для моей тревоги. Это, чёрт возьми, почти магия».">«После двух сессий фоновый шум в моей голове просто... прекратился. Я не знаю, как она это делает, но она будто нашла кнопку выключения звука для моей тревоги. Это, чёрт возьми, почти магия».</p>
+                        <p class="mt-4 font-bold text-right text-main-purple">- A.L.</p>
+                    </div>
+                    <!-- Review 2 -->
+                    <div class="review-card p-6 rounded-2xl shadow-lg">
+                        <p class="text-gray-700 italic" data-lang-en="&quot;I came to Inna as a skeptic with two degrees. I left with a sense of clarity I haven't felt in my entire adult life. I still don't understand how it works, but it absolutely works. Mind-blowing.&quot;" data-lang-ru="«Я пришла к Инне как скептик с двумя высшими образованиями. Ушла с чувством ясности, которого не испытывала за всю свою взрослую жизнь. Я до сих пор не понимаю, как это работает, но это, чёрт побери, работает. Охренеть».">«Я пришла к Инне как скептик с двумя высшими образованиями. Ушла с чувством ясности, которого не испытывала за всю свою взрослую жизнь. Я до сих пор не понимаю, как это работает, но это, чёрт побери, работает. Охренеть».</p>
+                        <p class="mt-4 font-bold text-right text-main-purple">- M.K.</p>
+                    </div>
+                    <!-- Review 3 -->
+                    <div class="review-card p-6 rounded-2xl shadow-lg">
+                        <p class="text-gray-700 italic" data-lang-en="&quot;My massage therapist hates Inna. For years, he called my right shoulder 'Stalingrad'. After two sessions, he touched it and said, 'Who did this? I can't do this.' Sorry, Igor.&quot;" data-lang-ru="«Мой массажист ненавидит Инну. Годами он называл моё правое плечо «Сталинград». После двух сессий с ней он потрогал моё плечо и спросил: «Это кто сделал? Я так не умею». Прости, Игорь».">«Мой массажист ненавидит Инну. Годами он называл моё правое плечо «Сталинград». После двух сессий с ней он потрогал моё плечо и спросил: «Это кто сделал? Я так не умею». Прости, Игорь».</p>
+                        <p class="mt-4 font-bold text-right text-main-purple">- S.V.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services / Pricing Section -->
+        <section id="services" class="bg-vibrant-purple py-16 sm:py-24">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl sm:text-4xl font-bold text-center mb-12 text-main-purple" data-lang-en="Work With Me" data-lang-ru="Работа со мной">Работа со мной</h2>
+                <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-8">
+                    <!-- Mini Session -->
+                    <div class="bg-white p-8 rounded-2xl shadow-xl text-center flex flex-col">
+                        <h3 class="text-2xl font-bold text-main-purple" data-lang-en="Mini Diagnostic Session" data-lang-ru="Мини-диагностика">Мини-диагностика</h3>
+                        <p class="text-gray-600 mt-2 flex-grow" data-lang-en="A focused 30-minute session to identify the primary source of your energy drain." data-lang-ru="Сфокусированная 30-минутная сессия для определения главного источника вашей утечки энергии.">Сфокусированная 30-минутная сессия для определения главного источника вашей утечки энергии.</p>
+                        <p class="text-5xl font-bold my-6 text-main-purple">$100</p>
+                        <a href="#" class="btn-secondary px-8 py-3 rounded-full font-bold text-lg mt-auto" data-lang-en="Book Now" data-lang-ru="Записаться">Записаться</a>
+                    </div>
+                    <!-- Full Session -->
+                    <div class="premium-card p-8 rounded-2xl shadow-2xl text-center flex flex-col transform md:scale-105">
+                        <h3 class="text-2xl font-bold" data-lang-en="Full Energy Alchemy Session" data-lang-ru="Полная сессия «Энергетическая Алхимия»">Полная сессия «Энергетическая Алхимия»</h3>
+                        <p class="text-gray-200 mt-2 flex-grow" data-lang-en="A comprehensive 90-minute deep dive to diagnose, clear, and recalibrate your entire energetic system." data-lang-ru="Комплексное 90-минутное глубокое погружение для диагностики, очистки и перенастройки всей вашей энергетической системы.">Комплексное 90-минутное глубокое погружение для диагностики, очистки и перенастройки всей вашей энергетической системы.</p>
+                        <p class="text-5xl font-bold my-6">$1,000</p>
+                        <a href="#" class="btn-premium px-8 py-3 rounded-full font-bold text-lg mt-auto" data-lang-en="Book Now" data-lang-ru="Записаться">Записаться</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white py-8">
+        <div class="container mx-auto px-6 text-center text-gray-500">
+            <p>&copy; <span id="year"></span> Inna Borodkina. All Rights Reserved.</p>
+            <p class="text-sm mt-2" data-lang-en="Energy work is a complement to, not a replacement for, professional medical or psychological advice." data-lang-ru="Энергетическая работа является дополнением, а не заменой профессиональной медицинской или психологической помощи.">Энергетическая работа является дополнением, а не заменой профессиональной медицинской или психологической помощи.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Function to switch language
+        function switchLang(lang) {
+            document.documentElement.lang = lang;
+            if (lang === 'ru') {
+                document.title = 'Инна Бородкина | Энергетический Алхимик';
+            } else {
+                document.title = 'Inna Borodkina | Energy Alchemist';
+            }
+
+            document.querySelectorAll('[data-lang-en]').forEach(el => {
+                const key = 'lang' + lang.charAt(0).toUpperCase() + lang.slice(1);
+                if (el.dataset[key]) {
+                    el.textContent = el.dataset[key];
+                }
+            });
+
+            // Update active button style
+            document.getElementById('lang-en-btn').classList.toggle('active', lang === 'en');
+            document.getElementById('lang-ru-btn').classList.toggle('active', lang === 'ru');
+        }
+
+        // Set current year in footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Initial language setup (defaults to Russian)
+        switchLang('ru');
+    </script>
+
+</body>
+</html>
